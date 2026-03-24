@@ -1,0 +1,3 @@
+C:/Users/heyit/OneDrive/Pictures/Streams and File I/MultiFile-Refactoring-IDE-main/cmake-build-debug/CMakeFiles/MultiFileIDE.dir
+C:/Users/heyit/OneDrive/Pictures/Streams and File I/MultiFile-Refactoring-IDE-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/heyit/OneDrive/Pictures/Streams and File I/MultiFile-Refactoring-IDE-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
